@@ -1,0 +1,51 @@
+# Dependências e caches
+node_modules/
+.expo/
+.gradle/
+.kotlin/
+.cxx/
+.idea/
+.vscode/
+*.iml
+*.tsbuildinfo
+
+# Builds e saídas locais
+build/
+dist/
+web-build/
+artifacts/
+*.apk
+*.aab
+*.jsbundle
+expo-env.d.ts
+/ios/
+/app-example/
+
+# Ambiente, credenciais e dados locais
+.env
+.env.*
+!.env.example
+local.properties
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+credentials.json
+google-services.json
+*.db
+*.db-shm
+*.db-wal
+
+# Referências internas e documentação do backend antigo
+/design/
+/API_FRONTEND.md
+/SPOTLEO_CLI_COMMANDS.md
+
+# Sistema e logs
+.DS_Store
+Thumbs.db
+*.log
+*.hprof

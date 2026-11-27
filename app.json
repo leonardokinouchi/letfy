@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Letfy",
+    "slug": "letfy",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/letfy-icon.png",
+    "scheme": "letfy",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "androidStatusBar": {
+      "backgroundColor": "#F7F8F5",
+      "barStyle": "dark-content",
+      "translucent": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/letfy-adaptive.png",
+        "backgroundColor": "#242724"
+      },
+      "permissions": [
+        "WAKE_LOCK",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "FOREGROUND_SERVICE_DATA_SYNC",
+        "POST_NOTIFICATIONS"
+      ],
+      "edgeToEdgeEnabled": false,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.spotle",
+      "versionCode": 4
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/letfy-icon.png"
+    },
+    "plugins": [
+      "expo-build-properties",
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/letfy-splash.png",
+          "imageWidth": 288,
+          "resizeMode": "contain",
+          "backgroundColor": "#F7F8F5"
+        }
+      ],
+      "expo-asset",
+      "expo-sqlite",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "db49b136-eb31-4ff3-9c39-ab196daa1073"
+      }
+    }
+  }
+}
